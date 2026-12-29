@@ -1,0 +1,12 @@
+[Desktop Entry]
+# Template: copy to ~/.local/share/applications/ and replace
+# /home/YOUR-USER/SentinelNet-Analyzer with your real project path.
+Type=Application
+Name=SentinelNet Analyzer
+Comment=Offline and live (authorized) PCAP analysis dashboard (localhost only)
+Exec=/home/YOUR-USER/SentinelNet-Analyzer/launch.sh
+Path=/home/YOUR-USER/SentinelNet-Analyzer
+Icon=network-workgroup
+Terminal=false
+Categories=Network;Security;Education;
+Keywords=pcap;network;security;analyzer;
